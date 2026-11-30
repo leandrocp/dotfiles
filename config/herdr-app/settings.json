@@ -1,0 +1,15 @@
+{
+  "zoom": 1,
+  "sounds": {
+    "enabled": true
+  },
+  "font": "Hack Nerd Font Mono",
+  "font_size": 14,
+  "font_ligatures": false,
+  "terminal_line_height": 1,
+  "terminal_cell_width": 1,
+  "terminal_scroll_speed": 1,
+  "minimum_contrast": 1,
+  "telemetry": false,
+  "theme": "tokyonight-moon"
+}

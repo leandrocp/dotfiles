@@ -6,7 +6,6 @@ cask "devtoys"
 cask "docker-desktop", args: { no_binaries: true }
 cask "font-hack-nerd-font"
 cask "hex"
-cask "hermes-desktop"
 cask "session-manager-plugin"
 cask "tinycast"
 cask "zen"

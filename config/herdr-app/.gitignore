@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/keys.json
+!/settings.json
+!/programs.json
+!/AGENTS.local.md
+
+!/themes/
+/themes/*
+!/themes/tokyonight-moon.json
+
+!/mods/
+/mods/*
+!/mods/inbox-toggle/
+/mods/*/jsconfig.json
+/mods/*/*.d.ts

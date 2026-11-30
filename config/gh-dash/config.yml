@@ -149,6 +149,20 @@ keybindings:
 repoPaths:
     :owner/:repo: ~/work/repos/:owner/:repo
 theme:
+    colors:
+        text:
+            primary: "#c8d3f5"
+            secondary: "#82aaff"
+            inverted: "#1e2030"
+            faint: "#636da6"
+            warning: "#ff757f"
+            success: "#c3e88d"
+        background:
+            selected: "#2d3f76"
+        border:
+            primary: "#82aaff"
+            secondary: "#444a73"
+            faint: "#2f334d"
     ui:
         sectionsShowCount: true
         table:
