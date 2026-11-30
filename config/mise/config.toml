@@ -79,6 +79,7 @@ trusted_config_paths = ["~/work/repos/supabase", "~/work/repos/leandrocp"]
 "~/.config/mise" = "~/.dotfiles/config/mise"
 "~/.config/nvim" = "~/.dotfiles/config/nvim"
 "~/.config/opencode" = "~/.dotfiles/config/opencode"
+"~/.config/openlogi/config.toml" = "~/.dotfiles/config/openlogi/config.toml"
 "~/.config/pgcli" = "~/.dotfiles/config/pgcli"
 "~/.pi/agent/AGENTS.md" = "~/.dotfiles/pi/agent/AGENTS.md"
 "~/.pi/agent/keybindings.json" = "~/.dotfiles/pi/agent/keybindings.json"
