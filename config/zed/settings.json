@@ -4,10 +4,13 @@
     "font_size": 14.0,
     "font_family": "Hack Nerd Font Mono"
   },
+  "auto_install_extensions": {
+    "catppuccin": true
+  },
   "icon_theme": "Zed (Default)",
   "theme": {
-    "mode": "dark",
-    "light": "One Light",
+    "mode": "light",
+    "light": "Catppuccin Latte",
     "dark": "Tokyo Night Moon"
   },
   "vim_mode": true

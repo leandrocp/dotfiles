@@ -66,14 +66,13 @@ trusted_config_paths = ["~/work/repos/supabase", "~/work/repos/leandrocp"]
 "~/.bin" = "~/.dotfiles/bin"
 "~/.claude/CLAUDE.md" = "~/.dotfiles/claude/CLAUDE.md"
 "~/.claude/skills" = "~/.dotfiles/skills"
-"~/.claude/themes/tokyonight-moon.json" = "~/.dotfiles/claude/themes/tokyonight-moon.json"
+"~/.claude/themes/catppuccin-latte.json" = "~/.dotfiles/claude/themes/catppuccin-latte.json"
 "~/.codex/AGENTS.md" = "~/.dotfiles/codex/AGENTS.md"
-"~/.codex/themes/tokyonight-moon.tmTheme" = "~/.dotfiles/codex/themes/tokyonight-moon.tmTheme"
+"~/.codex/themes/catppuccin-latte.tmTheme" = "~/.dotfiles/codex/themes/catppuccin-latte.tmTheme"
 "~/.config/bat" = "~/.dotfiles/config/bat"
 "~/.config/btop" = "~/.dotfiles/config/btop"
 "~/.config/eza" = "~/.dotfiles/config/eza"
 "~/.config/fsh" = "~/.dotfiles/config/fsh"
-"~/.config/gh-dash" = "~/.dotfiles/config/gh-dash"
 "~/.config/ghostty" = "~/.dotfiles/config/ghostty"
 "~/.config/git" = "~/.dotfiles/config/git"
 "~/.config/herdr-app" = "~/.dotfiles/config/herdr-app"
@@ -88,7 +87,7 @@ trusted_config_paths = ["~/work/repos/supabase", "~/work/repos/leandrocp"]
 "~/.pi/agent/AGENTS.md" = "~/.dotfiles/pi/agent/AGENTS.md"
 "~/.pi/agent/keybindings.json" = "~/.dotfiles/pi/agent/keybindings.json"
 "~/.pi/agent/settings.json" = "~/.dotfiles/pi/agent/settings.json"
-"~/.pi/agent/themes/tokyonight-moon.json" = "~/.dotfiles/pi/agent/themes/tokyonight-moon.json"
+"~/.pi/agent/themes/catppuccin-latte.json" = "~/.dotfiles/pi/agent/themes/catppuccin-latte.json"
 "~/.config/rectangle.json" = "~/.dotfiles/config/rectangle.json"
 "~/.config/ripgrep" = "~/.dotfiles/config/ripgrep"
 "~/.config/rex" = "~/.dotfiles/config/rex"
@@ -288,7 +287,6 @@ PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH" mise --no-env boots
 PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH" mise --no-env bootstrap packages upgrade --yes
 mise run brew
 mise up
-gh extension install dlvhdr/gh-dash 2>/dev/null || gh extension upgrade dlvhdr/gh-dash
 mix archive.install hex igniter_new --force
 pi update
 pi update --extensions

@@ -145,37 +145,37 @@ keyring = True
 
 # Custom colors for the completion menu, toolbar, etc.
 [colors]
-completion-menu.completion.current = 'bg:#2d3f76 #c8d3f5'
-completion-menu.completion = 'bg:#1e2030 #c8d3f5'
-completion-menu.meta.completion.current = 'bg:#2d3f76 #82aaff'
-completion-menu.meta.completion = 'bg:#1e2030 #828bb8'
-completion-menu.multi-column-meta = 'bg:#2f334d #828bb8'
-scrollbar.arrow = 'bg:#2f334d'
-scrollbar = 'bg:#3b4261'
-selected = '#c8d3f5 bg:#2d3f76'
-search = '#1e2030 bg:#ff966c'
-search.current = '#1e2030 bg:#ffc777'
-bottom-toolbar = 'bg:#1e2030 #828bb8'
-bottom-toolbar.off = 'bg:#1e2030 #636da6'
-bottom-toolbar.on = 'bg:#1e2030 #c8d3f5'
+completion-menu.completion.current = 'bg:#ccd0da #4c4f69'
+completion-menu.completion = 'bg:#e6e9ef #4c4f69'
+completion-menu.meta.completion.current = 'bg:#ccd0da #1e66f5'
+completion-menu.meta.completion = 'bg:#e6e9ef #6c6f85'
+completion-menu.multi-column-meta = 'bg:#dce0e8 #6c6f85'
+scrollbar.arrow = 'bg:#dce0e8'
+scrollbar = 'bg:#bcc0cc'
+selected = '#4c4f69 bg:#ccd0da'
+search = '#eff1f5 bg:#fe640b'
+search.current = '#eff1f5 bg:#df8e1d'
+bottom-toolbar = 'bg:#e6e9ef #6c6f85'
+bottom-toolbar.off = 'bg:#e6e9ef #8c8fa1'
+bottom-toolbar.on = 'bg:#e6e9ef #4c4f69'
 search-toolbar = 'noinherit bold'
 search-toolbar.text = 'nobold'
 system-toolbar = 'noinherit bold'
 arg-toolbar = 'noinherit bold'
 arg-toolbar.text = 'nobold'
-bottom-toolbar.transaction.valid = 'bg:#1e2030 #c3e88d bold'
-bottom-toolbar.transaction.failed = 'bg:#1e2030 #ff757f bold'
-prompt = '#82aaff'
-continuation = '#636da6'
-keyword = '#c099ff italic'
-literal.string = '#c3e88d'
-literal.number = '#ff966c'
+bottom-toolbar.transaction.valid = 'bg:#e6e9ef #40a02b bold'
+bottom-toolbar.transaction.failed = 'bg:#e6e9ef #d20f39 bold'
+prompt = '#1e66f5'
+continuation = '#8c8fa1'
+keyword = '#8839ef italic'
+literal.string = '#40a02b'
+literal.number = '#fe640b'
 
 # style classes for colored table output
-output.header = "#82aaff bold"
+output.header = "#1e66f5 bold"
 output.odd-row = ""
 output.even-row = ""
-output.null = "#636da6"
+output.null = "#8c8fa1"
 
 # Named queries are queries you can execute by name.
 [named queries]

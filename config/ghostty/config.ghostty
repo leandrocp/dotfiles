@@ -1,7 +1,7 @@
 # https://ghostty.org/docs/config/reference
 # https://github.com/search?q=path%3Aghostty%2Fconfig&type=code
 
-theme=TokyoNight Moon
+theme=Catppuccin Latte
 font-family=Hack
 font-feature=-calt,-liga,-dlig
 font-size=14

@@ -8,32 +8,32 @@ os:
   editInTerminal: true
 promptToReturnFromSubprocess: false
 gui:
-  # https://github.com/folke/tokyonight.nvim/blob/main/extras/lazygit/tokyonight_moon.yml
+  # https://github.com/catppuccin/lazygit/blob/1a4b26cbc2b5be05cc5494d0d7f764120a2cf86d/themes-mergable/latte/blue.yml
+  authorColors:
+    '*': '#7287fd'
   theme:
     activeBorderColor:
-      - '#ff966c'
+      - '#1e66f5'
       - bold
     inactiveBorderColor:
-      - '#589ed7'
+      - '#6c6f85'
     searchingActiveBorderColor:
-      - '#ff966c'
-      - bold
+      - '#df8e1d'
     optionsTextColor:
-      - '#82aaff'
+      - '#1e66f5'
     selectedLineBgColor:
-      - '#2d3f76'
+      - '#ccd0da'
+    inactiveViewSelectedLineBgColor:
+      - '#9ca0b0'
     cherryPickedCommitFgColor:
-      - '#82aaff'
+      - '#1e66f5'
     cherryPickedCommitBgColor:
-      - '#c099ff'
+      - '#bcc0cc'
     markedBaseCommitFgColor:
-      - '#82aaff'
+      - '#1e66f5'
     markedBaseCommitBgColor:
-      - '#ffc777'
+      - '#df8e1d'
     unstagedChangesColor:
-      - '#c53b53'
+      - '#d20f39'
     defaultFgColor:
-      - '#c8d3f5'
-
-authorColors:
-  '*': '#c099ff'
+      - '#4c4f69'

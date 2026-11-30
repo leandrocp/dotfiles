@@ -7,10 +7,15 @@
 
 !/themes/
 /themes/*
-!/themes/tokyonight-moon.json
+!/themes/catppuccin-latte.json
+
+!/layouts/
+/layouts/*
+!/layouts/space-tree.json
 
 !/mods/
 /mods/*
 !/mods/inbox-toggle/
+!/mods/space-tree/
 /mods/*/jsconfig.json
 /mods/*/*.d.ts

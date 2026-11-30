@@ -1,6 +1,6 @@
 {
   "lastChangelogVersion": "1.6.1",
-  "theme": "tokyonight-moon",
+  "theme": "catppuccin-latte",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-5.6-sol",
   "defaultThinkingLevel": "high",
