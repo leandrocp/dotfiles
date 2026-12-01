@@ -8,9 +8,6 @@ os:
   editInTerminal: true
 promptToReturnFromSubprocess: false
 gui:
-  # https://github.com/catppuccin/lazygit/blob/1a4b26cbc2b5be05cc5494d0d7f764120a2cf86d/themes-mergable/latte/blue.yml
-  authorColors:
-    '*': '#7287fd'
   theme:
     activeBorderColor:
       - '#1e66f5'
@@ -37,3 +34,6 @@ gui:
       - '#d20f39'
     defaultFgColor:
       - '#4c4f69'
+    # https://github.com/catppuccin/lazygit/blob/1a4b26cbc2b5be05cc5494d0d7f764120a2cf86d/themes-mergable/latte/blue.yml
+    authorColors:
+      '*': '#7287fd'

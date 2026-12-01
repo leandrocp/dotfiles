@@ -42,9 +42,13 @@ export default class SpaceTree extends View {
     this.autoNames = JSON.parse(localStorage.getItem(NAMES) ?? "{}");
     this.agyTitles = new Map(); // terminal address -> conversation title
     this.agyBusy = false;
+    this.repos = new Map(); // machine + folder -> repo name, or null outside git
+    this.reposBusy = false;
     if (!checking()) {
       this.refreshMachines(cx);
       this.refreshAgyTitles(cx);
+      this.refreshRepos(cx);
+      cx.timer.every(3000, (cx) => this.refreshRepos(cx));
       cx.timer.every(15000, (cx) => this.refreshMachines(cx));
       cx.timer.every(3000, (cx) => this.refreshAgyTitles(cx));
       cx.timer.every(1000, () => this.followTitles());
@@ -145,9 +149,7 @@ export default class SpaceTree extends View {
     let changed = false;
     for (const space of spaces()) {
       for (const tab of space.tabs ?? []) {
-        const pane = ps.find((p) => p.tab === tab.id && p.focused)
-          ?? ps.find((p) => p.tab === tab.id && p.program?.agent)
-          ?? ps.find((p) => p.tab === tab.id);
+        const pane = this.leadPane(tab, ps);
         if (!pane) continue;
         const term = pane.terminal ? ts.get(pane.terminal) : null;
         const agy = this.isAgy(pane, term);
@@ -211,6 +213,61 @@ export default class SpaceTree extends View {
       } catch {}
       cx.notify();
     });
+  }
+
+  leadPane(tab, ps = panes()) {
+    return ps.find((p) => p.tab === tab.id && p.focused)
+      ?? ps.find((p) => p.tab === tab.id && p.program?.agent)
+      ?? ps.find((p) => p.tab === tab.id);
+  }
+
+  // Each tab can sit in its own repo, so the repo is resolved per folder:
+  // a worktree reports its main checkout's .git as the common dir.
+  refreshRepos(cx) {
+    if (this.reposBusy) return;
+    const ps = panes();
+    const todo = new Map();
+    for (const space of spaces()) {
+      for (const tab of space.tabs ?? []) {
+        const cwd = this.leadPane(tab, ps)?.cwd;
+        if (!cwd) continue;
+        const key = `${space.machine ?? ""}\u0000${cwd}`;
+        if (!this.repos.has(key)) todo.set(key, { cwd, on: space.machine ?? null });
+      }
+    }
+    if (!todo.size) return;
+    this.reposBusy = true;
+    cx.spawn(async (cx) => {
+      try {
+        for (const [key, { cwd, on }] of todo) {
+          let repo = null;
+          try {
+            const r = await exec("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], { cwd, on, timeout: 5000 });
+            if (r.code === 0) {
+              const dir = r.stdout.trim().replace(/\/+$/, "");
+              const parts = dir.split("/");
+              const last = parts.pop();
+              repo = last === ".git" ? parts.pop() ?? null : last.replace(/\.git$/, "");
+            }
+          } catch {}
+          this.repos.set(key, repo);
+        }
+      } finally {
+        this.reposBusy = false;
+      }
+      cx.notify();
+    });
+  }
+
+  // Where a tab works: "repo · branch" in git, else its folder.
+  place(space, tab) {
+    const pane = this.leadPane(tab);
+    if (!pane?.cwd) return null;
+    const repo = this.repos.get(`${space.machine ?? ""}\u0000${pane.cwd}`);
+    if (repo === undefined) return null;
+    const folder = pane.cwd.replace(/\/+$/, "").split("/").pop() || "/";
+    const text = repo ? (pane.branch ? `${repo} · ${pane.branch}` : repo) : folder;
+    return { text, path: pane.cwd };
   }
 
   // The program a tab runs: an agent's own program wins, else its first pane's.
@@ -396,6 +453,7 @@ export default class SpaceTree extends View {
   tabRow(space, tab, t, narrow, last) {
     const program = this.program(tab);
     const name = this.tabName(tab);
+    const place = this.place(space, tab);
     const status = tab.status ? this.indicator(tab.status, t) : null;
     // Only the tab of the space on screen is current: every space keeps its
     // own shown tab, but the other spaces' are just entries in the list.
@@ -406,7 +464,7 @@ export default class SpaceTree extends View {
     };
     if (narrow) {
       return h_flex().id(`tab-${tab.id}`).h(34).flex_none().px(6).gap(3).rounded(6).items_center()
-        .tooltip(`${space.name} › ${name}`)
+        .tooltip(place ? `${space.name} › ${name}\n${place.text}` : `${space.name} › ${name}`)
         .when(current, (el) => el.bg(t.selected))
         .when(!current, (el) => el.hover((s) => s.bg(t.hover)))
         .when(tab.settled, (el) => el.opacity(0.55))
@@ -443,9 +501,13 @@ export default class SpaceTree extends View {
         div().absolute().left(4).right(4).top(2).bottom(pillBottom).rounded(6).bg(pill)))
       .when(current, (el) => el.child(
         div().absolute().left(4).right(4).top(2).bottom(pillBottom).rounded(6).bg(t.hover)))
+      .when(Boolean(place), (el) => el.tooltip(place.path))
       .child(this.programIcon(program, t))
-      .child(div().flex_1().min_w(0).truncate().text_size(12.5)
-        .text_color(current ? t.foreground : t.muted).child(tab.zoomed ? `${name} Z` : name))
+      .child(v_flex().flex_1().min_w(0)
+        .child(div().min_w(0).truncate().text_size(12.5)
+          .text_color(current ? t.foreground : t.muted).child(tab.zoomed ? `${name} Z` : name))
+        .when(Boolean(place), (el) => el.child(div().min_w(0).truncate().text_size(11)
+          .text_color(t.dim).child(place.text))))
       .when(Boolean(status), (el) => el.child(
         div().size(20).flex_none().flex().items_center().justify_center().child(status)))
       // The current tab always offers close; any other tab shows it on hover.

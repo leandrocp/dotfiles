@@ -11,11 +11,13 @@
 
 !/layouts/
 /layouts/*
-!/layouts/space-tree.json
+!/layouts/vertical-tabs.json
 
 !/mods/
 /mods/*
 !/mods/inbox-toggle/
+!/mods/skillsgate/
 !/mods/space-tree/
+!/mods/wt-tab/
 /mods/*/jsconfig.json
 /mods/*/*.d.ts

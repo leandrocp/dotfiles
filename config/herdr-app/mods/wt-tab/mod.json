@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "New worktree tab",
+  "overlay": { "kind": "dialog", "width": 440 },
+  "palette": [
+    { "title": "New worktree tab", "command": "mod.open", "args": { "name": "wt-tab" }, "group": "Tabs", "words": "worktree wt branch claude" }
+  ]
+}

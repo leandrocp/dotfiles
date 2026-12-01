@@ -115,6 +115,24 @@
               "min": 280,
               "max": 900,
               "hidden": true
+            },
+            {
+              "id": "skillsgate-panel",
+              "type": "column",
+              "size": {
+                "px": 400
+              },
+              "min": 380,
+              "max": 720,
+              "children": [
+                {
+                  "id": "skillsgate",
+                  "type": "block",
+                  "content": {
+                    "mod": "skillsgate"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -153,6 +171,19 @@
               },
               "size": {
                 "px": 146
+              }
+            },
+            {
+              "id": "skillsgate-toggle",
+              "type": "block",
+              "content": {
+                "mod": "skillsgate",
+                "props": {
+                  "role": "toggle"
+                }
+              },
+              "size": {
+                "px": 118
               }
             }
           ]

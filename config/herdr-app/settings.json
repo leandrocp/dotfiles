@@ -11,5 +11,8 @@
   "terminal_scroll_speed": 1,
   "minimum_contrast": 1,
   "telemetry": false,
-  "theme": "catppuccin-latte"
+  "theme": "catppuccin-latte",
+  "worktrees": {
+    "directory": "~/work/worktrees"
+  }
 }
