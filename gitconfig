@@ -92,3 +92,6 @@
 	helper = !$HOME/.local/share/mise/shims/gh auth git-credential
 [credential "https://gitea.home.arpa"]
 	helper = osxkeychain
+[credential "https://ampcode.com/"]
+	helper = 
+	helper = !amp git-credential-helper
