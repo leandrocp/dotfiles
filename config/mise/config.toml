@@ -285,6 +285,7 @@ PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH" mise --no-env boots
 PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH" mise --no-env bootstrap packages upgrade --yes
 mise run brew
 mise up
+mix local.hex --force
 mix archive.install hex igniter_new --force
 pi update
 pi update --extensions
