@@ -33,3 +33,5 @@ preexec() {
 [[ "$ZPROF" == "1" ]] && zprof
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+source ~/.config/hindsight/amp-env.sh

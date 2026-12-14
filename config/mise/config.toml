@@ -256,7 +256,7 @@ python -m http.server "$port"
 
 [tasks.amp-runner]
 description = "Start Amp runner"
-run = "amp --no-tui --no-serve-cwd --discover-dirs=$HOME/work --discover-depth 4"
+run = "amp --no-tui --no-serve-cwd --share --discover-dirs=$HOME/work --discover-depth 4"
 
 [tasks.brew]
 description = "Install or upgrade Brewfile packages that mise can't manage"
