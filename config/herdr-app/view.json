@@ -1,0 +1,118 @@
+{
+  "active": "sp7fe335c77ab2a4f8e744d62c144363de",
+  "spaces": {
+    "sp7fe335c77ab2a4f8e744d62c144363de": "tb9ce190dc8fc0b022d36e7caff768cdcc"
+  },
+  "tabs": {
+    "tb9ce190dc8fc0b022d36e7caff768cdcc": {
+      "focused": "p2ce29dc655e7ce957b2f6ad895aeed47",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    }
+  },
+  "recent": [
+    {
+      "name": "",
+      "folder": "/Users/leandro/.dotfiles"
+    },
+    {
+      "name": "💾 Broadcast Persistence",
+      "folder": "/Users/leandro"
+    }
+  ],
+  "attention": {
+    "t1": {
+      "word": null,
+      "seen": true
+    },
+    "t10": {
+      "word": null,
+      "seen": true
+    },
+    "t11": {
+      "word": null,
+      "seen": true
+    },
+    "t12": {
+      "word": null,
+      "seen": true
+    },
+    "t13": {
+      "word": null,
+      "seen": true
+    },
+    "t14": {
+      "word": null,
+      "seen": true
+    },
+    "t15": {
+      "word": null,
+      "seen": true
+    },
+    "t16": {
+      "word": null,
+      "seen": true
+    },
+    "t17": {
+      "word": null,
+      "seen": true
+    },
+    "t18": {
+      "word": null,
+      "seen": true
+    },
+    "t19": {
+      "word": null,
+      "seen": true
+    },
+    "t1b": {
+      "word": "blocked",
+      "seen": true
+    },
+    "t1c": {
+      "word": "done",
+      "seen": true
+    },
+    "t1d": {
+      "word": "done",
+      "seen": true
+    },
+    "t1h": {
+      "word": null,
+      "seen": true
+    },
+    "t2": {
+      "word": null,
+      "seen": true
+    },
+    "t3": {
+      "word": null,
+      "seen": true
+    },
+    "t4": {
+      "word": null,
+      "seen": true
+    },
+    "t5": {
+      "word": null,
+      "seen": true
+    },
+    "t6": {
+      "word": "idle",
+      "seen": true
+    },
+    "t7": {
+      "word": null,
+      "seen": true
+    },
+    "t8": {
+      "word": null,
+      "seen": true
+    },
+    "t9": {
+      "word": null,
+      "seen": true
+    }
+  }
+}

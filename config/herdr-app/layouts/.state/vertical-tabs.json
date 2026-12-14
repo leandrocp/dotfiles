@@ -1,0 +1,227 @@
+{
+  "nodes": {
+    "panel": {
+      "hidden": false
+    },
+    "panel-body": {
+      "active": "changes"
+    },
+    "sidebar": {
+      "size": {
+        "px": 330.0
+      }
+    },
+    "skillsgate-panel": {
+      "hidden": true
+    }
+  },
+  "file": {
+    "id": "root",
+    "type": "row",
+    "children": [
+      {
+        "id": "sidebar",
+        "type": "column",
+        "children": [
+          {
+            "id": "brand",
+            "type": "block",
+            "content": {
+              "mod": "chrome-fold"
+            },
+            "size": {
+              "px": 46.0
+            },
+            "window_drag": true
+          },
+          {
+            "id": "tree",
+            "type": "block",
+            "content": {
+              "mod": "space-tree"
+            },
+            "size": {
+              "weight": 2.0
+            },
+            "min": 120.0
+          },
+          {
+            "id": "agents",
+            "type": "block",
+            "content": {
+              "mod": "agents-fold"
+            },
+            "size": {
+              "weight": 1.0
+            },
+            "min": 28.0
+          }
+        ],
+        "size": {
+          "px": 280.0
+        },
+        "min": 44.0,
+        "max": 560.0,
+        "background": "chrome",
+        "resizable": true
+      },
+      {
+        "id": "work",
+        "type": "column",
+        "children": [
+          {
+            "id": "work-body",
+            "type": "row",
+            "children": [
+              {
+                "id": "main",
+                "type": "block",
+                "content": {
+                  "tab": "active",
+                  "pane": {
+                    "header": {
+                      "content": {
+                        "mod": "pane-cwdless"
+                      },
+                      "reveal": "always",
+                      "height": 30.0,
+                      "position": "top"
+                    },
+                    "background": "background",
+                    "border": {
+                      "width": 1.0,
+                      "color": "border"
+                    },
+                    "radius": 10.0,
+                    "gap": 8.0,
+                    "lone": true
+                  }
+                }
+              },
+              {
+                "id": "panel",
+                "type": "column",
+                "children": [
+                  {
+                    "id": "panel-body",
+                    "type": "stack",
+                    "children": [
+                      {
+                        "id": "files",
+                        "type": "block",
+                        "content": {
+                          "mod": "files"
+                        }
+                      },
+                      {
+                        "id": "changes",
+                        "type": "block",
+                        "content": {
+                          "mod": "vertical-changes"
+                        }
+                      }
+                    ],
+                    "active": "files"
+                  }
+                ],
+                "size": {
+                  "px": 368.0
+                },
+                "min": 280.0,
+                "max": 900.0,
+                "hidden": true
+              },
+              {
+                "id": "skillsgate-panel",
+                "type": "column",
+                "children": [
+                  {
+                    "id": "skillsgate",
+                    "type": "block",
+                    "content": {
+                      "mod": "skillsgate"
+                    }
+                  }
+                ],
+                "size": {
+                  "px": 400.0
+                },
+                "min": 380.0,
+                "max": 720.0
+              }
+            ],
+            "padding": 8.0,
+            "gap": 8.0
+          },
+          {
+            "id": "bottom",
+            "type": "row",
+            "children": [
+              {
+                "id": "status",
+                "type": "block",
+                "content": {
+                  "mod": "status-cwd"
+                },
+                "size": {
+                  "weight": 1.0
+                }
+              },
+              {
+                "id": "idle-cleanup",
+                "type": "block",
+                "content": {
+                  "mod": "idle-cleanup"
+                },
+                "size": {
+                  "px": 56.0
+                }
+              },
+              {
+                "id": "panel-toggles",
+                "type": "block",
+                "content": {
+                  "mod": "panel-toggles"
+                },
+                "size": {
+                  "px": 146.0
+                }
+              },
+              {
+                "id": "skillsgate-toggle",
+                "type": "block",
+                "content": {
+                  "mod": "skillsgate",
+                  "props": {
+                    "role": "toggle"
+                  }
+                },
+                "size": {
+                  "px": 118.0
+                }
+              }
+            ],
+            "size": {
+              "px": 28.0
+            }
+          }
+        ]
+      }
+    ],
+    "background": "canvas",
+    "terminal_padding": [
+      14.0,
+      12.0
+    ],
+    "divider": {
+      "width": 1.0,
+      "color": "border"
+    },
+    "titlebar": "none",
+    "traffic_lights": [
+      12.0,
+      16.0
+    ],
+    "preview": "layouts/vertical-tabs.svg"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Replies",
+  "focusable": true,
+  "palette": [{ "title": "Suggested replies", "command": "mod.open", "args": { "name": "replies-toggle" }, "words": "predict suggestions next" }]
+}
