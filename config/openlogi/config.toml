@@ -34,7 +34,6 @@ repeat_boost = 135
 [devices."serial:2626apwg5gy8"]
 dpi = 1300
 scroll_resolution = "low"
-smooth_wheel = false
 dpi_presets = [
     800,
     1100,

@@ -37,6 +37,7 @@ Set the model on every subagent call; do not let it inherit the main model. Do n
 - Authorized pushes use a non-tracking topic branch and open a PR by default; pushing to the default branch requires an explicit request naming that branch.
 - Create topic branches with `git switch --no-track -c <topic> origin/<default>`, verify they do not track the remote default branch, unset an unsafe upstream with `git branch --unset-upstream`, and push with `git push -u origin HEAD`.
 - Do not add `Co-Authored-By` trailers to commit messages.
+- NEVER add a "Validation" block or section to a PR description.
 
 ## Tool use
 

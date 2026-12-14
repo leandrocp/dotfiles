@@ -1,0 +1,27 @@
+{
+  "place": "none",
+  "title": "Idle Cleanup",
+  "overlay": {
+    "kind": "popup",
+    "width": 270,
+    "height": 340
+  },
+  "palette": [
+    {
+      "title": "Idle Cleanup settings",
+      "command": "mod.open",
+      "args": { "name": "idle-cleanup" },
+      "words": "auto close inactive terminal sweep"
+    },
+    {
+      "title": "Clean idle terminals now",
+      "command": "idle-cleanup.clean",
+      "words": "close inactive shell sweep"
+    },
+    {
+      "title": "Toggle idle terminal cleanup",
+      "command": "idle-cleanup.toggle",
+      "words": "pause resume auto close"
+    }
+  ]
+}
