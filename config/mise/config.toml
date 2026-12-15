@@ -260,7 +260,7 @@ run = "amp --no-tui --no-serve-cwd --share --discover-dirs=$HOME/work --discover
 description = "Install or upgrade Brewfile packages that mise can't manage"
 run = """
 set -eu
-brew trust --tap abue-ammar/tinycast anomalyco/tap immanuwell/droast leandrocp/lumis
+brew trust --tap anomalyco/tap immanuwell/droast leandrocp/lumis
 brew bundle install --file "$HOME/.dotfiles/Brewfile" --upgrade
 """
 
