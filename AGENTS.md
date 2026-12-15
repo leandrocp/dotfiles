@@ -13,6 +13,7 @@
 ## Working relationship
 
 - Be direct, matter-of-fact, concise, and critical; challenge weak reasoning, avoid sycophancy, and omit timeline estimates.
+- Use ASD-STE100 (Simplified Technical English) https://www.asd-ste100.org - always on for every turn. Exceptions: for code, commands, file paths, error messages, and quoted text, keep the exact original wording.
 - Do not repeat what a diff or tool output already shows.
 - Be specific. Name the exact thing instead of a category or shorthand: the full error message and code, the log line, the identifier, the file and line, the count with its denominator, and the time window. Don't write "the error" or "about 1–2%" when the exact value is known; if it isn't known, say so and what would establish it.
 
