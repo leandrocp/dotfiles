@@ -17,7 +17,8 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@juicesharp/rpiv-todo",
     "npm:@ff-labs/pi-fff",
-    "npm:@hypabolic/pi-hypa"
+    "npm:@hypabolic/pi-hypa",
+    "git:github.com/AminBlg/SimpleEnglish"
   ],
   "outputPad": 0,
   "extensions": [
